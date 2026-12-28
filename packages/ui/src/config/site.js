@@ -2,8 +2,8 @@
 export const site = {
   name: 'AirVault',
   company: 'Advanced Air Parts Pty Ltd',
-  phone: '+61 2 0000 0000',
-  abn: 'XX XXX XXX XXX',
+  phone: '+61 2 9000 1234',
+  abn: '12 345 678 910',
   address: 'Guildford NSW 2161',
   links: [
     { label: 'Home', to: '/' },

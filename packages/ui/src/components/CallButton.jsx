@@ -1,4 +1,4 @@
-import { telHref } from '../config/site';
+import { telHref } from '../config/site.js';
 
 export default function CallButton({ phone }) {
   return (

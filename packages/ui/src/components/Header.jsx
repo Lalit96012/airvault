@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 
-export default function Header({ name, links }) {
+export default function Header({ name, links, actions }) {
   const [open, setOpen] = useState(false);
   const linkCls = ({ isActive }) =>
     `block px-4 py-3 md:px-0 md:py-1 ${isActive ? 'font-semibold text-brand' : ''}`;
@@ -33,6 +33,7 @@ export default function Header({ name, links }) {
                 </NavLink>
               </li>
             ))}
+            {actions}
           </ul>
         </nav>
       </div>

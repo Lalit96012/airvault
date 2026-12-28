@@ -1,13 +1,13 @@
 import { render, screen } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter } from 'react-router-dom';
-import Header from '../components/Header';
-import Footer from '../components/Footer';
-import CallButton from '../components/CallButton';
-import Button from '../components/Button';
-import Input from '../components/Input';
-import Modal from '../components/Modal';
-import { site, telHref } from '../config/site';
+import Header from '../components/Header.jsx';
+import Footer from '../components/Footer.jsx';
+import CallButton from '../components/CallButton.jsx';
+import Button from '../components/Button.jsx';
+import Input from '../components/Input.jsx';
+import Modal from '../components/Modal.jsx';
+import { site, telHref } from '../config/site.js';
 
 const wrap = (ui, path = '/') => render(<MemoryRouter initialEntries={[path]}>{ui}</MemoryRouter>);
 
